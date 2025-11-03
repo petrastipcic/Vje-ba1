@@ -42,7 +42,7 @@
             this.label5 = new System.Windows.Forms.Label();
             this.nupIspit = new System.Windows.Forms.NumericUpDown();
             this.label6 = new System.Windows.Forms.Label();
-            this.maskedTextBox1 = new System.Windows.Forms.MaskedTextBox();
+            this.mtbMobilni = new System.Windows.Forms.MaskedTextBox();
             this.label7 = new System.Windows.Forms.Label();
             this.rbMusko = new System.Windows.Forms.RadioButton();
             this.rbZensko = new System.Windows.Forms.RadioButton();
@@ -184,13 +184,13 @@
             this.label6.TabIndex = 13;
             this.label6.Text = "Mobilni";
             // 
-            // maskedTextBox1
+            // mtbMobilni
             // 
-            this.maskedTextBox1.Location = new System.Drawing.Point(46, 114);
-            this.maskedTextBox1.Mask = "(999) 000-00-00";
-            this.maskedTextBox1.Name = "maskedTextBox1";
-            this.maskedTextBox1.Size = new System.Drawing.Size(100, 20);
-            this.maskedTextBox1.TabIndex = 14;
+            this.mtbMobilni.Location = new System.Drawing.Point(46, 114);
+            this.mtbMobilni.Mask = "(999) 000-00-00";
+            this.mtbMobilni.Name = "mtbMobilni";
+            this.mtbMobilni.Size = new System.Drawing.Size(100, 20);
+            this.mtbMobilni.TabIndex = 14;
             // 
             // label7
             // 
@@ -257,6 +257,7 @@
             this.btnPotvrdi.TabIndex = 20;
             this.btnPotvrdi.Text = "Potvrdi";
             this.btnPotvrdi.UseVisualStyleBackColor = true;
+            this.btnPotvrdi.Click += new System.EventHandler(this.btnPotvrdi_Click);
             // 
             // mcKalendar
             // 
@@ -278,7 +279,7 @@
             this.Controls.Add(this.rbZensko);
             this.Controls.Add(this.rbMusko);
             this.Controls.Add(this.label7);
-            this.Controls.Add(this.maskedTextBox1);
+            this.Controls.Add(this.mtbMobilni);
             this.Controls.Add(this.label6);
             this.Controls.Add(this.nupIspit);
             this.Controls.Add(this.label5);
@@ -318,7 +319,7 @@
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.NumericUpDown nupIspit;
         private System.Windows.Forms.Label label6;
-        private System.Windows.Forms.MaskedTextBox maskedTextBox1;
+        private System.Windows.Forms.MaskedTextBox mtbMobilni;
         private System.Windows.Forms.Label label7;
         private System.Windows.Forms.RadioButton rbMusko;
         private System.Windows.Forms.RadioButton rbZensko;
